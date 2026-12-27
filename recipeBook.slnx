@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RecipeBook.Api/RecipeBook.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
